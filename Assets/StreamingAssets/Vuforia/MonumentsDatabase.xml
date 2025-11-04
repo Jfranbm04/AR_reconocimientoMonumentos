@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="coliseo" size="50.000000 35.000000" />
+    <ImageTarget name="alhambra" size="50.000000 33.291668" />
+    <ImageTarget name="vendingMachine" size="100.000000 75.000000" />
+    <ImageTarget name="florence" size="100.000000 66.935486" />
+    <ImageTarget name="pisa" size="100.000000 66.666664" />
+    <ImageTarget name="guiza" size="100.000000 61.416668" />
+    <ImageTarget name="eiffel" size="100.000000 130.078125" />
+  </Tracking>
+</QCARConfig>
